@@ -59,7 +59,7 @@ export class HospitalEntryScene extends Phaser.Scene {
 
     // INPUT
     this.cursors = this.input.keyboard!.createCursorKeys();
-    this.keys = this.input.keyboard!.addKeys({ W:"W",A:"A",S:"S",D:"D", SHIFT:"SHIFT", SPACE:"SPACE" });
+    this.keys = this.input.keyboard!.addKeys({ W:"W",A:"A",S:"S",D:"D", SHIFT:"SHIFT", SPACE:"SPACE", E:"E" });
 
     // UI
     this.noiseBar = this.add.rectangle(20, 20, 120, 8, 0x00ff7b).setOrigin(0,0).setScrollFactor(0).setDepth(2000);
